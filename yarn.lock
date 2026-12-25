@@ -2606,7 +2606,7 @@ regexp.prototype.flags@^1.5.2:
     es-errors "^1.3.0"
     set-function-name "^2.0.1"
 
-repo-rater.js@^1.1.0:
+repo-rater.js@1.2.0:
   version "1.2.0"
   resolved "https://registry.yarnpkg.com/repo-rater.js/-/repo-rater.js-1.2.0.tgz#50e9307ff94a9e3f56be58b775cf8b53ea5d38a8"
   integrity sha512-A3Azq/RVRmCU+a4ykzsFH+3gr0FkWrFMCgKnnQLFvWo68xtFSyvu6T3O+6CWKrNSYUofo3qd8x2cdKidGIjGdw==
