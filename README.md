@@ -1,7 +1,7 @@
 > **Sunset.** [RepoRater](https://github.com/EddieHubCommunity/RepoRater) and this Discord bot have been retired. They are no longer maintained, hosted, or accepting new users.
 
 <div align="center">
-<img height="150" width="150" src="https://github.com/EddieHubCommunity/RepoRater/raw/ee5f3e61ec1bd7676f02af93d4f3d0e3e3122c57/public/reporater-logo.png" />
+<img height="150" width="150" src="https://github.com/EddieHubCommunity/RepoRater/raw/ee5f3e61ec1bd7676f02af93d4f3d0e3e3122c57/public/reporater-logo.png" alt="RepoRater logo" />
 <h1>RepoRater Discord Bot</h1>
 <p>Discord Bot that wraps around the EddieHub Repo Rater API for easier access 🌟</p>
 </div>
@@ -46,4 +46,4 @@ DISCORD_TOKEN=
 
 ## 📝 License
 
-This project is licensed under the GNU GPL v3 License. See the [LICENSE](LICENSE) file for more information.
+GPL-3.0-only. See [LICENSE](LICENSE).

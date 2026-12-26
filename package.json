@@ -1,9 +1,18 @@
 {
   "name": "bot-repo-rater",
   "version": "0.2.11",
+  "description": "Discord bot for the EddieHub RepoRater API. RepoRater is discontinued, so the commands no longer work.",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ikrishg/bot-repo-rater.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ikrishg/bot-repo-rater/issues"
+  },
+  "homepage": "https://github.com/ikrishg/bot-repo-rater#readme",
   "main": "dist/index.js",
   "author": "@ikrishg",
-  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
     "@sapphire/decorators": "^6.0.2",
@@ -19,7 +28,7 @@
     "common-tags": "^1.8.2",
     "discord.js": "14.x",
     "lodash": "^4.17.21",
-    "repo-rater.js": "^1.1.0"
+    "repo-rater.js": "1.2.0"
   },
   "devDependencies": {
     "@sapphire/cli": "1.9.3",
@@ -56,5 +65,6 @@
     "lint:fix": "eslint src/**/*.{ts,js} --fix",
     "clean": "rm -rf dist/"
   },
-  "prettier": "@sapphire/prettier-config"
+  "prettier": "@sapphire/prettier-config",
+  "license": "GPL-3.0-only"
 }

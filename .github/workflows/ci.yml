@@ -1,4 +1,7 @@
 name: ci
+permissions:
+  contents: read
+
 on:
   push:
     branches:
@@ -7,7 +10,7 @@ on:
 
 env:
   APP_NAME: bot-repo-rater
-  NODE_VERSION: 21
+  NODE_VERSION: 22
 
 jobs:
   build:
