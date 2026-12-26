@@ -26,7 +26,7 @@ A [Sapphire](https://www.sapphirejs.dev/) / discord.js bot for the EddieHub Disc
 
 ## Running it anyway
 
-Only `/ping` can work without a RepoRater backend.
+Only `/ping` can work without a RepoRater backend. In the Discord Developer Portal, turn on **Message Content Intent** on your application's Bot page first; the bot always asks for it, and Discord refuses the connection without it.
 
 ```sh
 yarn install --frozen-lockfile
